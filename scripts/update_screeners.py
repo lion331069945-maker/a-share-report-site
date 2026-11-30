@@ -261,7 +261,7 @@ def evaluate(quote, target_date):
         ("近1月新高", 20),
         ("近3月新高", 60),
         ("近半年新高", 120),
-        ("近一年新高", min(250, len(points) - 1)),
+        ("近一年新高", 250),
     ]
     previous_points = points[:-1]
     best_type = None

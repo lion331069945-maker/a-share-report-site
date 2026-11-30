@@ -1,0 +1,84 @@
+{
+  "date": "2026-11-30",
+  "ranking": "按周末至当日的信息增量、主流媒体覆盖和对科技叙事/A股主线的潜在影响综合排序；热度为编辑判断，非量化热搜榜。",
+  "items": [
+    {
+      "category": "全球科技",
+      "heat": "高｜人形机器人 / CES预期",
+      "title": "三星人形机器人拟于明年1月亮相，灵巧手与制造能力成为周末科技焦点",
+      "whyHot": "11月29日路透、30日彭博与韩国媒体相继报道三星展示原型、筹备CES亮相；消费电子巨头入局让具身智能再次成为跨市场话题。具体时间仍属知情人士消息。",
+      "impact": "叙事从机器人演示延伸到灵巧手、精密传动与量产工艺；A股可观察电机、减速器、传感器、机器视觉。海外入局不等于国内企业获得订单。",
+      "relatedThemes": ["人形机器人", "灵巧手", "精密传动", "机器视觉", "消费电子"],
+      "watch": "看正式发布、可靠性测试、量产计划与供应商认证；区分原型演示与商业交付。",
+      "source": "Reuters（11月29日） / Bloomberg（11月30日） / Aju Press",
+      "url": "https://www.tbsnews.net/world/samsung-electronics-gears-debut-its-first-humanoid-robot-1617121",
+      "publishedDate": "2026-11-30",
+      "crossCheckUrls": ["https://uk.finance.yahoo.com/news/samsung-prepares-first-humanoid-robot-072328887.html", "https://www.ajupress.com/view/20261130101252182"]
+    },
+    {
+      "category": "AI基础设施",
+      "heat": "高｜数据中心 / 电网与水资源",
+      "title": "昆士兰暂停Anthropic拟入驻数据中心审批60个工作日，AI扩容再遇电力与水资源约束",
+      "whyHot": "11月30日路透与Forbes Australia报道，Western Downs Digital Park审批暂停；规划负载1.44GW的项目把大型AI园区的落地条件推上焦点。",
+      "impact": "电网接入、供电、冷却和审批可能决定算力交付节奏；A股关注电网设备、液冷与数据中心工程，但项目延期也可能推迟硬件收入确认。",
+      "relatedThemes": ["AI数据中心", "电网设备", "液冷", "算力交付", "云计算"],
+      "watch": "跟踪州政府决定、并网及供水方案；规划容量应与已投运容量分开判断。",
+      "source": "Reuters / Forbes Australia（11月30日）",
+      "url": "https://malaysia.news.yahoo.com/australian-state-pauses-anthropics-big-081547830.html",
+      "publishedDate": "2026-11-30",
+      "crossCheckUrls": ["https://www.forbes.com.au/news/innovation/anthropic-western-downs-data-centre-planning-freeze/"]
+    },
+    {
+      "category": "AI Agent",
+      "heat": "中高｜企业Agent / 云桌面",
+      "title": "AWS预览WorkSpaces智能体协作，把模型、工具权限和企业工作流放入云桌面",
+      "whyHot": "AWS于11月29日公布预览，30日科技媒体跟进；Agent从独立聊天工具进入受管理的工作环境，应用入口和治理成为新的竞争点。",
+      "impact": "可能强化企业软件、云桌面、身份权限与安全审计的整合需求；A股映射为软件和云服务的观察线索，商业化还需用户付费与采用数据。",
+      "relatedThemes": ["AI Agent", "云桌面", "企业软件", "身份与权限", "网络安全"],
+      "watch": "仍处预览阶段；跟踪可用地区、定价、工具连接和企业部署进度。",
+      "source": "AWS官方公告（11月29日） / Modern Workspace Pro（11月30日）",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/",
+      "publishedDate": "2026-11-29",
+      "crossCheckUrls": ["https://mwpro.co.uk/blog/2026/11/30/amazon-workspaces-now-lets-people-and-ai-agents-collaborate-side-by-side-securely-from-first-login-preview/"]
+    },
+    {
+      "category": "宏观财经",
+      "heat": "高｜11月PMI / 增长与政策预期",
+      "title": "11月制造业PMI回升至49.4%，综合PMI升至50.0%，需求修复仍待确认",
+      "whyHot": "国家统计局11月30日发布：制造业PMI较上月升0.1个百分点，综合产出指数升0.3个百分点；制造业仍在临界点下方，是今日市场必须对照的宏观增量。",
+      "impact": "制造业设备与科技成长的盘面强度，需要订单和企业盈利验证；新订单指数49.4%提示内需修复力度仍有限，不能由单日股市普涨推导全面复苏。",
+      "relatedThemes": ["宏观政策", "制造业", "工业自动化", "企业订单", "风险偏好"],
+      "watch": "观察后续内需政策、订单分项和12月数据；服务业与制造业分项不应混用。",
+      "source": "国家统计局（11月30日09:30） / Investing.com经济日历交叉核对",
+      "url": "https://www.stats.gov.cn/zwfwck/sjfb/202611/t20261130_1965954.html",
+      "publishedDate": "2026-11-30",
+      "crossCheckUrls": ["https://cn.investing.com/economic-calendar/中国官方制造业pmi-594"]
+    },
+    {
+      "category": "开源AI",
+      "heat": "中｜多模态开源 / 私有部署",
+      "title": "Ling-3.2-air开放权重进入周末讨论，多模态模型的本地部署生态继续扩展",
+      "whyHot": "inclusionAI模型仓库已提供开放权重和说明，周末AI资讯持续关注。仓库更新时间早于今日，按近期生态进展收录，不标为11月30日首发。",
+      "impact": "图文与视频能力的开放部署，为文档自动化、企业知识处理和国产推理基础设施提供新选项；能否形成收入取决于实际部署成本和客户工作量。",
+      "relatedThemes": ["开源AI", "多模态", "私有部署", "国产算力", "文档自动化"],
+      "watch": "以官方模型卡、许可证、推理兼容性与独立实测为准；发布方跑分不等同于生产表现。",
+      "source": "inclusionAI官方Hugging Face模型卡 / 11月29日AI资讯交叉核对",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-air",
+      "publishedDate": "2026-11-24",
+      "crossCheckUrls": ["https://zglg.work/ai/today/2026-11-29"]
+    },
+    {
+      "category": "具身智能",
+      "heat": "中｜工业机器人 / 实际交付",
+      "title": "现代起亚首台量产MobED将交付核废物设施巡检，机器人商业化出现具体场景",
+      "whyHot": "现代汽车集团11月30日公告首个工业客户交付，配备热成像与空气传感器用于安全巡检；相较单纯新品演示，这一事件提供了客户与使用任务。",
+      "impact": "工业巡检、移动底盘、传感器与控制系统有望受益于危险场景自动化；这是应用路径证据，尚不足以证明大规模订单。",
+      "relatedThemes": ["工业机器人", "移动底盘", "热成像", "传感器", "安全巡检"],
+      "watch": "核验持续运行可靠性、追加采购与单位经济性；首台交付和规模化收入之间仍有距离。",
+      "source": "Hyundai Motor Group官方公告 / RobotsBeat（11月30日）",
+      "url": "https://www.hyundaimotorgroup.com/en/news/hyundai-motor-company-and-kias-robotics-lab-deploys-mobed-at-radioactive-waste-facility-for-first-industrial-application",
+      "publishedDate": "2026-11-30",
+      "crossCheckUrls": ["https://robotsbeat.com/hyundai-kia-mobed-first-delivery-korad-nuclear-waste-inspection/"]
+    }
+  ]
+}

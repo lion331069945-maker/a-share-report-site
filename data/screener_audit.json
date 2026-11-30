@@ -1,0 +1,2407 @@
+{
+  "date": "2026-11-30",
+  "computedAt": "2026-11-30 20:17:20 +08:00",
+  "engine": "scripts/update_screeners.py evaluate/build_candidate_quotes",
+  "source": "当日已核验封板池报价（全A接口连接中断降级） + HTTPS 前复权日K；报价与日K收盘价/涨跌幅逐只核对",
+  "fallbackReason": "curl: (56) schannel: server closed abruptly (missing close_notify)\r\ncurl: (56) schannel: server closed abruptly (missing close_notify)\r\ncurl: (56) schannel: server closed abruptly (missing close_notif",
+  "universe": 226,
+  "candidates": 217,
+  "checked": 101,
+  "failures": [
+    {
+      "code": "920092",
+      "error": "1.920092: 1.920092: missing daily bar for 2026-11-30"
+    },
+    {
+      "code": "300663",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "300873",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "920220",
+      "error": "1.920220: 1.920220: missing daily bar for 2026-11-30"
+    },
+    {
+      "code": "920870",
+      "error": "1.920870: 1.920870: missing daily bar for 2026-11-30"
+    },
+    {
+      "code": "920593",
+      "error": "1.920593: 1.920593: missing daily bar for 2026-11-30"
+    },
+    {
+      "code": "920025",
+      "error": "1.920025: 1.920025: missing daily bar for 2026-11-30"
+    },
+    {
+      "code": "300461",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "688827",
+      "error": "Fewer than 35 historical daily bars"
+    },
+    {
+      "code": "301313",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "300567",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "301550",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "300652",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "301391",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "300607",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "300688",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "301316",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "300115",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "300339",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "300047",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "300946",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "300695",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "300843",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "300720",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "300556",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "300984",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "300925",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "300901",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "000676",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002892",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "000922",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002298",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002037",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002642",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002272",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002565",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002734",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002445",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002902",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002368",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002268",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "000034",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002857",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002792",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "000158",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002723",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "000026",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002261",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002290",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "001325",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002164",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002242",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002150",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002785",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002222",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002872",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002897",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002957",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002931",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "001393",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002947",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002025",
+      "error": "0.002025: 0.002025: missing daily bar for 2026-11-30"
+    },
+    {
+      "code": "002708",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002384",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "001306",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002281",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "003021",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002371",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002747",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "000410",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002484",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "000062",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002631",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002849",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "000716",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002774",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002535",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "000889",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "003031",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002916",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "001309",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "000988",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "001339",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002436",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002779",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002008",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002409",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "003033",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002338",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002975",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002929",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002979",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002156",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002536",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "000559",
+      "error": "0.000559: 0.000559: missing daily bar for 2026-11-30"
+    },
+    {
+      "code": "000962",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002119",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "001239",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002046",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002248",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002837",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002990",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "000766",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "000510",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002971",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002048",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "000409",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002403",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002905",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "000700",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002026",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "000731",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "002081",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "000151",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "000837",
+      "error": "Quote and daily K disagree"
+    },
+    {
+      "code": "003029",
+      "error": "Quote and daily K disagree"
+    }
+  ],
+  "newHighMatches": 20,
+  "maMatches": 43,
+  "evidence": [
+    {
+      "code": "600105",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 121,
+      "close": 23.08,
+      "high": 23.08,
+      "pct": 10.01,
+      "previousHighs": {
+        "20": 25.2,
+        "60": 51.09,
+        "120": 57.47
+      },
+      "movingAverages": {
+        "ma5": 20.39,
+        "ma10": 20.34,
+        "ma15": 20.974666666666668,
+        "ma20": 21.3775
+      }
+    },
+    {
+      "code": "600114",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 129,
+      "close": 19.0,
+      "high": 19.0,
+      "pct": 10.02,
+      "previousHighs": {
+        "20": 22.38,
+        "60": 33.14,
+        "120": 42.12
+      },
+      "movingAverages": {
+        "ma5": 17.038,
+        "ma10": 17.083000000000002,
+        "ma15": 18.048000000000002,
+        "ma20": 18.7745
+      }
+    },
+    {
+      "code": "600165",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 118,
+      "close": 2.77,
+      "high": 2.77,
+      "pct": 9.92,
+      "previousHighs": {
+        "20": 2.85,
+        "60": 3.56
+      },
+      "movingAverages": {
+        "ma5": 2.472,
+        "ma10": 2.462,
+        "ma15": 2.5060000000000002,
+        "ma20": 2.5695
+      }
+    },
+    {
+      "code": "600183",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 121,
+      "close": 74.84,
+      "high": 74.84,
+      "pct": 9.99,
+      "previousHighs": {
+        "20": 82.11,
+        "60": 150.0,
+        "120": 176.86
+      },
+      "movingAverages": {
+        "ma5": 64.952,
+        "ma10": 62.787,
+        "ma15": 64.57066666666667,
+        "ma20": 66.966
+      }
+    },
+    {
+      "code": "600186",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 118,
+      "close": 10.57,
+      "high": 10.57,
+      "pct": 9.99,
+      "previousHighs": {
+        "20": 9.91,
+        "60": 14.18
+      },
+      "movingAverages": {
+        "ma5": 9.366,
+        "ma10": 9.271,
+        "ma15": 9.020666666666667,
+        "ma20": 8.966
+      }
+    },
+    {
+      "code": "600222",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 116,
+      "close": 6.01,
+      "high": 6.01,
+      "pct": 10.07,
+      "previousHighs": {
+        "20": 6.78,
+        "60": 8.95
+      },
+      "movingAverages": {
+        "ma5": 5.468,
+        "ma10": 5.591,
+        "ma15": 5.849333333333333,
+        "ma20": 6.04
+      }
+    },
+    {
+      "code": "600246",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 116,
+      "close": 10.13,
+      "high": 10.13,
+      "pct": 9.99,
+      "previousHighs": {
+        "20": 11.5,
+        "60": 15.53
+      },
+      "movingAverages": {
+        "ma5": 9.014,
+        "ma10": 9.042,
+        "ma15": 9.524000000000001,
+        "ma20": 9.602
+      }
+    },
+    {
+      "code": "600330",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 113,
+      "close": 15.93,
+      "high": 15.93,
+      "pct": 10.01,
+      "previousHighs": {
+        "20": 18.65,
+        "60": 32.31
+      },
+      "movingAverages": {
+        "ma5": 14.05,
+        "ma10": 13.936000000000002,
+        "ma15": 14.665333333333333,
+        "ma20": 15.163
+      }
+    },
+    {
+      "code": "600353",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 124,
+      "close": 18.02,
+      "high": 18.02,
+      "pct": 10.01,
+      "previousHighs": {
+        "20": 21.05,
+        "60": 42.11,
+        "120": 47.9
+      },
+      "movingAverages": {
+        "ma5": 16.044,
+        "ma10": 15.994,
+        "ma15": 16.79266666666667,
+        "ma20": 17.381999999999998
+      }
+    },
+    {
+      "code": "600367",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 112,
+      "close": 24.22,
+      "high": 24.22,
+      "pct": 9.99,
+      "previousHighs": {
+        "20": 28.55,
+        "60": 40.85
+      },
+      "movingAverages": {
+        "ma5": 21.964,
+        "ma10": 22.219,
+        "ma15": 23.466,
+        "ma20": 24.4105
+      }
+    },
+    {
+      "code": "600371",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 115,
+      "close": 12.28,
+      "high": 12.28,
+      "pct": 10.04,
+      "previousHighs": {
+        "20": 13.69,
+        "60": 18.5
+      },
+      "movingAverages": {
+        "ma5": 11.638,
+        "ma10": 11.215,
+        "ma15": 11.377999999999998,
+        "ma20": 11.5945
+      }
+    },
+    {
+      "code": "600410",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 115,
+      "close": 22.99,
+      "high": 22.99,
+      "pct": 10.0,
+      "previousHighs": {
+        "20": 20.9,
+        "60": 20.9
+      },
+      "movingAverages": {
+        "ma5": 19.596,
+        "ma10": 18.384999999999998,
+        "ma15": 16.856,
+        "ma20": 15.7085
+      }
+    },
+    {
+      "code": "600467",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 110,
+      "close": 4.18,
+      "high": 4.18,
+      "pct": 10.0,
+      "previousHighs": {
+        "20": 4.24,
+        "60": 4.24
+      },
+      "movingAverages": {
+        "ma5": 3.7619999999999996,
+        "ma10": 3.3339999999999996,
+        "ma15": 3.07,
+        "ma20": 2.8594999999999997
+      }
+    },
+    {
+      "code": "600487",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 116,
+      "close": 41.94,
+      "high": 41.94,
+      "pct": 9.99,
+      "previousHighs": {
+        "20": 46.9,
+        "60": 76.44
+      },
+      "movingAverages": {
+        "ma5": 37.086,
+        "ma10": 37.253,
+        "ma15": 38.656,
+        "ma20": 39.6445
+      }
+    },
+    {
+      "code": "600498",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 120,
+      "close": 30.0,
+      "high": 30.0,
+      "pct": 10.01,
+      "previousHighs": {
+        "20": 30.68,
+        "60": 48.39
+      },
+      "movingAverages": {
+        "ma5": 26.151999999999997,
+        "ma10": 25.868000000000002,
+        "ma15": 26.598000000000003,
+        "ma20": 26.982499999999998
+      }
+    },
+    {
+      "code": "600520",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 104,
+      "close": 24.28,
+      "high": 24.28,
+      "pct": 10.01,
+      "previousHighs": {
+        "20": 23.17,
+        "60": 28.85
+      },
+      "movingAverages": {
+        "ma5": 20.984,
+        "ma10": 21.084,
+        "ma15": 20.875333333333334,
+        "ma20": 20.809
+      }
+    },
+    {
+      "code": "600525",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 110,
+      "close": 4.18,
+      "high": 4.18,
+      "pct": 10.0,
+      "previousHighs": {
+        "20": 4.14,
+        "60": 5.7
+      },
+      "movingAverages": {
+        "ma5": 3.7619999999999996,
+        "ma10": 3.8009999999999997,
+        "ma15": 3.8473333333333333,
+        "ma20": 3.893
+      }
+    },
+    {
+      "code": "600545",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 137,
+      "close": 2.99,
+      "high": 2.99,
+      "pct": 9.93,
+      "previousHighs": {
+        "20": 3.27,
+        "60": 4.96,
+        "120": 6.88
+      },
+      "movingAverages": {
+        "ma5": 2.718,
+        "ma10": 2.7329999999999997,
+        "ma15": 2.8306666666666667,
+        "ma20": 2.9035
+      }
+    },
+    {
+      "code": "600584",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 125,
+      "close": 57.84,
+      "high": 57.84,
+      "pct": 10.0,
+      "previousHighs": {
+        "20": 57.89,
+        "60": 83.18,
+        "120": 111.17
+      },
+      "movingAverages": {
+        "ma5": 51.326,
+        "ma10": 52.016999999999996,
+        "ma15": 52.28,
+        "ma20": 52.344500000000004
+      }
+    },
+    {
+      "code": "600589",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 103,
+      "close": 6.52,
+      "high": 6.52,
+      "pct": 9.95,
+      "previousHighs": {
+        "20": 6.6,
+        "60": 8.62
+      },
+      "movingAverages": {
+        "ma5": 5.764,
+        "ma10": 5.8469999999999995,
+        "ma15": 5.981333333333334,
+        "ma20": 6.0504999999999995
+      }
+    },
+    {
+      "code": "600619",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 115,
+      "close": 15.92,
+      "high": 15.92,
+      "pct": 10.02,
+      "previousHighs": {
+        "20": 15.35,
+        "60": 15.35
+      },
+      "movingAverages": {
+        "ma5": 14.434000000000001,
+        "ma10": 14.428999999999998,
+        "ma15": 13.678,
+        "ma20": 13.2595
+      }
+    },
+    {
+      "code": "600641",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 114,
+      "close": 30.54,
+      "high": 30.54,
+      "pct": 10.01,
+      "previousHighs": {
+        "20": 38.79,
+        "60": 52.58
+      },
+      "movingAverages": {
+        "ma5": 27.318,
+        "ma10": 27.826999999999998,
+        "ma15": 29.698,
+        "ma20": 30.113999999999997
+      }
+    },
+    {
+      "code": "600699",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 117,
+      "close": 20.38,
+      "high": 20.38,
+      "pct": 9.98,
+      "previousHighs": {
+        "20": 23.31,
+        "60": 24.5
+      },
+      "movingAverages": {
+        "ma5": 18.580000000000002,
+        "ma10": 18.749000000000002,
+        "ma15": 19.594,
+        "ma20": 20.043
+      }
+    },
+    {
+      "code": "600715",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 107,
+      "close": 3.03,
+      "high": 3.03,
+      "pct": 10.18,
+      "previousHighs": {
+        "20": 3.74,
+        "60": 3.74
+      },
+      "movingAverages": {
+        "ma5": 2.88,
+        "ma10": 2.822,
+        "ma15": 2.997333333333333,
+        "ma20": 2.887
+      }
+    },
+    {
+      "code": "600797",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 112,
+      "close": 6.49,
+      "high": 6.49,
+      "pct": 10.0,
+      "previousHighs": {
+        "20": 6.44,
+        "60": 7.83
+      },
+      "movingAverages": {
+        "ma5": 5.74,
+        "ma10": 5.791,
+        "ma15": 5.9126666666666665,
+        "ma20": 6.0075
+      }
+    },
+    {
+      "code": "600825",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 108,
+      "close": 13.6,
+      "high": 13.6,
+      "pct": 10.03,
+      "previousHighs": {
+        "20": 14.67,
+        "60": 16.34
+      },
+      "movingAverages": {
+        "ma5": 12.190000000000001,
+        "ma10": 11.748999999999999,
+        "ma15": 12.116666666666667,
+        "ma20": 12.395
+      }
+    },
+    {
+      "code": "600839",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 113,
+      "close": 7.29,
+      "high": 7.29,
+      "pct": 9.95,
+      "previousHighs": {
+        "20": 6.63,
+        "60": 7.45
+      },
+      "movingAverages": {
+        "ma5": 6.272,
+        "ma10": 5.922,
+        "ma15": 5.639333333333334,
+        "ma20": 5.509
+      }
+    },
+    {
+      "code": "601208",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 107,
+      "close": 31.16,
+      "high": 31.16,
+      "pct": 9.99,
+      "previousHighs": {
+        "20": 36.7,
+        "60": 56.78
+      },
+      "movingAverages": {
+        "ma5": 27.639999999999997,
+        "ma10": 27.733999999999998,
+        "ma15": 29.067999999999998,
+        "ma20": 30.258
+      }
+    },
+    {
+      "code": "601595",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 104,
+      "close": 34.28,
+      "high": 34.28,
+      "pct": 10.01,
+      "previousHighs": {
+        "20": 46.83,
+        "60": 46.83
+      },
+      "movingAverages": {
+        "ma5": 31.939999999999998,
+        "ma10": 31.927,
+        "ma15": 34.78933333333334,
+        "ma20": 35.1245
+      }
+    },
+    {
+      "code": "601869",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 107,
+      "close": 243.58,
+      "high": 243.58,
+      "pct": 10.0,
+      "previousHighs": {
+        "20": 288.5,
+        "60": 499.01
+      },
+      "movingAverages": {
+        "ma5": 214.42600000000002,
+        "ma10": 214.42,
+        "ma15": 225.518,
+        "ma20": 232.9605
+      }
+    },
+    {
+      "code": "601908",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 121,
+      "close": 2.74,
+      "high": 2.74,
+      "pct": 10.04,
+      "previousHighs": {
+        "20": 2.96,
+        "60": 3.27,
+        "120": 4.68
+      },
+      "movingAverages": {
+        "ma5": 2.498,
+        "ma10": 2.524,
+        "ma15": 2.5953333333333335,
+        "ma20": 2.661
+      }
+    },
+    {
+      "code": "603007",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 102,
+      "close": 3.91,
+      "high": 3.91,
+      "pct": 10.14,
+      "previousHighs": {
+        "20": 4.64,
+        "60": 5.18
+      },
+      "movingAverages": {
+        "ma5": 3.518,
+        "ma10": 3.5420000000000003,
+        "ma15": 3.772,
+        "ma20": 3.942
+      }
+    },
+    {
+      "code": "603009",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 108,
+      "close": 49.68,
+      "high": 49.68,
+      "pct": 10.01,
+      "previousHighs": {
+        "20": 55.0,
+        "60": 55.0
+      },
+      "movingAverages": {
+        "ma5": 45.342,
+        "ma10": 44.348,
+        "ma15": 46.34866666666667,
+        "ma20": 47.620999999999995
+      }
+    },
+    {
+      "code": "603030",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 102,
+      "close": 3.48,
+      "high": 3.48,
+      "pct": 10.13,
+      "previousHighs": {
+        "20": 3.16,
+        "60": 3.16
+      },
+      "movingAverages": {
+        "ma5": 2.898,
+        "ma10": 2.54,
+        "ma15": 2.3006666666666664,
+        "ma20": 2.169
+      }
+    },
+    {
+      "code": "603040",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 104,
+      "close": 39.2,
+      "high": 39.2,
+      "pct": 9.99,
+      "previousHighs": {
+        "20": 45.7,
+        "60": 59.24
+      },
+      "movingAverages": {
+        "ma5": 35.275999999999996,
+        "ma10": 33.782,
+        "ma15": 35.984,
+        "ma20": 36.4625
+      }
+    },
+    {
+      "code": "603051",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 99,
+      "close": 26.36,
+      "high": 26.36,
+      "pct": 10.02,
+      "previousHighs": {
+        "20": 26.9,
+        "60": 28.24
+      },
+      "movingAverages": {
+        "ma5": 22.78,
+        "ma10": 21.43,
+        "ma15": 22.395333333333333,
+        "ma20": 23.0105
+      }
+    },
+    {
+      "code": "603052",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 99,
+      "close": 35.49,
+      "high": 35.49,
+      "pct": 10.01,
+      "previousHighs": {
+        "20": 40.98,
+        "60": 67.61
+      },
+      "movingAverages": {
+        "ma5": 31.692,
+        "ma10": 31.881999999999998,
+        "ma15": 33.51466666666667,
+        "ma20": 34.416000000000004
+      }
+    },
+    {
+      "code": "603061",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 103,
+      "close": 209.74,
+      "high": 209.74,
+      "pct": 10.0,
+      "previousHighs": {
+        "20": 270.0,
+        "60": 402.59
+      },
+      "movingAverages": {
+        "ma5": 188.56400000000002,
+        "ma10": 193.93099999999998,
+        "ma15": 206.96133333333333,
+        "ma20": 214.308
+      }
+    },
+    {
+      "code": "603090",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 105,
+      "close": 27.59,
+      "high": 27.59,
+      "pct": 10.01,
+      "previousHighs": {
+        "20": 32.16,
+        "60": 43.51
+      },
+      "movingAverages": {
+        "ma5": 24.872,
+        "ma10": 24.766,
+        "ma15": 26.233333333333334,
+        "ma20": 27.241000000000003
+      }
+    },
+    {
+      "code": "603105",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 105,
+      "close": 7.81,
+      "high": 7.81,
+      "pct": 10.0,
+      "previousHighs": {
+        "20": 8.48,
+        "60": 10.78
+      },
+      "movingAverages": {
+        "ma5": 7.058,
+        "ma10": 6.9430000000000005,
+        "ma15": 7.290666666666667,
+        "ma20": 7.481999999999999
+      }
+    },
+    {
+      "code": "603119",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 108,
+      "close": 58.29,
+      "high": 58.29,
+      "pct": 10.0,
+      "previousHighs": {
+        "20": 68.23,
+        "60": 68.23
+      },
+      "movingAverages": {
+        "ma5": 52.674,
+        "ma10": 51.202,
+        "ma15": 54.126,
+        "ma20": 56.1985
+      }
+    },
+    {
+      "code": "603124",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 101,
+      "close": 74.82,
+      "high": 74.82,
+      "pct": 10.0,
+      "previousHighs": {
+        "20": 89.43,
+        "60": 148.56
+      },
+      "movingAverages": {
+        "ma5": 65.914,
+        "ma10": 65.227,
+        "ma15": 68.83200000000001,
+        "ma20": 72.095
+      }
+    },
+    {
+      "code": "603163",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 99,
+      "close": 59.14,
+      "high": 59.14,
+      "pct": 10.01,
+      "previousHighs": {
+        "20": 70.5,
+        "60": 92.8
+      },
+      "movingAverages": {
+        "ma5": 53.27,
+        "ma10": 55.862,
+        "ma15": 58.641333333333336,
+        "ma20": 60.8215
+      }
+    },
+    {
+      "code": "603179",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 105,
+      "close": 47.56,
+      "high": 47.56,
+      "pct": 9.99,
+      "previousHighs": {
+        "20": 52.0,
+        "60": 52.0
+      },
+      "movingAverages": {
+        "ma5": 43.166000000000004,
+        "ma10": 42.125,
+        "ma15": 43.82,
+        "ma20": 44.788
+      }
+    },
+    {
+      "code": "603186",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 106,
+      "close": 137.78,
+      "high": 137.78,
+      "pct": 10.0,
+      "previousHighs": {
+        "20": 165.15,
+        "60": 249.46
+      },
+      "movingAverages": {
+        "ma5": 122.516,
+        "ma10": 123.91600000000001,
+        "ma15": 128.53066666666666,
+        "ma20": 132.881
+      }
+    },
+    {
+      "code": "603220",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 110,
+      "close": 16.78,
+      "high": 16.78,
+      "pct": 10.03,
+      "previousHighs": {
+        "20": 16.33,
+        "60": 21.0
+      },
+      "movingAverages": {
+        "ma5": 14.644,
+        "ma10": 14.89,
+        "ma15": 14.75,
+        "ma20": 14.711000000000002
+      }
+    },
+    {
+      "code": "603226",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 101,
+      "close": 23.44,
+      "high": 23.44,
+      "pct": 10.0,
+      "previousHighs": {
+        "20": 28.1,
+        "60": 54.0
+      },
+      "movingAverages": {
+        "ma5": 20.863999999999997,
+        "ma10": 21.194,
+        "ma15": 22.728666666666665,
+        "ma20": 23.186500000000002
+      }
+    },
+    {
+      "code": "603232",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 108,
+      "close": 14.12,
+      "high": 14.12,
+      "pct": 9.97,
+      "previousHighs": {
+        "20": 14.49,
+        "60": 21.26
+      },
+      "movingAverages": {
+        "ma5": 12.468,
+        "ma10": 12.214,
+        "ma15": 12.672,
+        "ma20": 12.991999999999999
+      }
+    },
+    {
+      "code": "603236",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 105,
+      "close": 94.22,
+      "high": 94.22,
+      "pct": 10.01,
+      "previousHighs": {
+        "20": 88.8,
+        "60": 88.8
+      },
+      "movingAverages": {
+        "ma5": 83.612,
+        "ma10": 80.73400000000001,
+        "ma15": 81.57466666666666,
+        "ma20": 80.82000000000001
+      }
+    },
+    {
+      "code": "603256",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 104,
+      "close": 77.52,
+      "high": 77.52,
+      "pct": 10.0,
+      "previousHighs": {
+        "20": 87.16,
+        "60": 165.58
+      },
+      "movingAverages": {
+        "ma5": 67.952,
+        "ma10": 66.942,
+        "ma15": 69.25266666666667,
+        "ma20": 71.17699999999999
+      }
+    },
+    {
+      "code": "603283",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 129,
+      "close": 42.52,
+      "high": 42.52,
+      "pct": 10.01,
+      "previousHighs": {
+        "20": 46.44,
+        "60": 52.1,
+        "120": 73.0
+      },
+      "movingAverages": {
+        "ma5": 38.112,
+        "ma10": 37.817,
+        "ma15": 39.122,
+        "ma20": 38.668
+      }
+    },
+    {
+      "code": "603286",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 104,
+      "close": 56.44,
+      "high": 56.44,
+      "pct": 10.0,
+      "previousHighs": {
+        "20": 64.94,
+        "60": 64.94
+      },
+      "movingAverages": {
+        "ma5": 51.212,
+        "ma10": 49.504000000000005,
+        "ma15": 52.97533333333333,
+        "ma20": 53.366
+      }
+    },
+    {
+      "code": "603297",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 106,
+      "close": 105.97,
+      "high": 105.97,
+      "pct": 10.0,
+      "previousHighs": {
+        "20": 123.32,
+        "60": 123.32
+      },
+      "movingAverages": {
+        "ma5": 95.312,
+        "ma10": 96.878,
+        "ma15": 102.04933333333334,
+        "ma20": 102.9115
+      }
+    },
+    {
+      "code": "603303",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 102,
+      "close": 24.02,
+      "high": 24.02,
+      "pct": 9.98,
+      "previousHighs": {
+        "20": 29.04,
+        "60": 29.95
+      },
+      "movingAverages": {
+        "ma5": 21.246000000000002,
+        "ma10": 21.317,
+        "ma15": 22.375333333333334,
+        "ma20": 23.4005
+      }
+    },
+    {
+      "code": "603306",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 105,
+      "close": 43.57,
+      "high": 43.57,
+      "pct": 10.0,
+      "previousHighs": {
+        "20": 52.06,
+        "60": 91.35
+      },
+      "movingAverages": {
+        "ma5": 38.72,
+        "ma10": 38.031,
+        "ma15": 40.349333333333334,
+        "ma20": 41.813
+      }
+    },
+    {
+      "code": "603337",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 103,
+      "close": 41.5,
+      "high": 41.5,
+      "pct": 9.99,
+      "previousHighs": {
+        "20": 53.52,
+        "60": 53.58
+      },
+      "movingAverages": {
+        "ma5": 37.498000000000005,
+        "ma10": 37.32,
+        "ma15": 39.934666666666665,
+        "ma20": 41.671
+      }
+    },
+    {
+      "code": "603386",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 102,
+      "close": 17.57,
+      "high": 17.57,
+      "pct": 10.02,
+      "previousHighs": {
+        "20": 16.05,
+        "60": 22.4
+      },
+      "movingAverages": {
+        "ma5": 15.11,
+        "ma10": 14.785,
+        "ma15": 14.614,
+        "ma20": 14.520500000000002
+      }
+    },
+    {
+      "code": "603421",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 106,
+      "close": 5.52,
+      "high": 5.52,
+      "pct": 9.96,
+      "previousHighs": {
+        "20": 6.04,
+        "60": 10.08
+      },
+      "movingAverages": {
+        "ma5": 4.8759999999999994,
+        "ma10": 4.872,
+        "ma15": 5.056,
+        "ma20": 5.1455
+      }
+    },
+    {
+      "code": "603435",
+      "date": "2026-11-30",
+      "firstDate": "2026-07-04",
+      "bars": 72,
+      "close": 35.0,
+      "high": 35.0,
+      "pct": 9.99,
+      "previousHighs": {
+        "20": 37.88,
+        "60": 56.18
+      },
+      "movingAverages": {
+        "ma5": 31.381999999999998,
+        "ma10": 31.643,
+        "ma15": 32.796,
+        "ma20": 33.67
+      }
+    },
+    {
+      "code": "603496",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 109,
+      "close": 20.76,
+      "high": 20.76,
+      "pct": 10.02,
+      "previousHighs": {
+        "20": 21.5,
+        "60": 27.85
+      },
+      "movingAverages": {
+        "ma5": 18.224,
+        "ma10": 18.584,
+        "ma15": 18.961333333333336,
+        "ma20": 19.052
+      }
+    },
+    {
+      "code": "603500",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 102,
+      "close": 10.48,
+      "high": 10.48,
+      "pct": 9.97,
+      "previousHighs": {
+        "20": 11.71,
+        "60": 11.71
+      },
+      "movingAverages": {
+        "ma5": 9.366,
+        "ma10": 9.309999999999999,
+        "ma15": 9.836,
+        "ma20": 10.020999999999999
+      }
+    },
+    {
+      "code": "603516",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 105,
+      "close": 53.11,
+      "high": 53.11,
+      "pct": 10.0,
+      "previousHighs": {
+        "20": 60.87,
+        "60": 109.69
+      },
+      "movingAverages": {
+        "ma5": 48.038,
+        "ma10": 46.052,
+        "ma15": 48.39533333333334,
+        "ma20": 50.7585
+      }
+    },
+    {
+      "code": "603626",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 110,
+      "close": 28.47,
+      "high": 28.47,
+      "pct": 10.01,
+      "previousHighs": {
+        "20": 32.31,
+        "60": 32.31
+      },
+      "movingAverages": {
+        "ma5": 25.766,
+        "ma10": 24.467,
+        "ma15": 26.095333333333333,
+        "ma20": 26.5875
+      }
+    },
+    {
+      "code": "603629",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 112,
+      "close": 68.59,
+      "high": 68.59,
+      "pct": 10.01,
+      "previousHighs": {
+        "20": 73.97,
+        "60": 148.08
+      },
+      "movingAverages": {
+        "ma5": 60.922000000000004,
+        "ma10": 62.284000000000006,
+        "ma15": 62.016666666666666,
+        "ma20": 62.4605
+      }
+    },
+    {
+      "code": "603636",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 106,
+      "close": 7.91,
+      "high": 7.91,
+      "pct": 10.01,
+      "previousHighs": {
+        "20": 9.55,
+        "60": 9.78
+      },
+      "movingAverages": {
+        "ma5": 7.022,
+        "ma10": 7.138,
+        "ma15": 7.718,
+        "ma20": 7.9670000000000005
+      }
+    },
+    {
+      "code": "603663",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 105,
+      "close": 29.28,
+      "high": 29.28,
+      "pct": 9.99,
+      "previousHighs": {
+        "20": 32.77,
+        "60": 51.51
+      },
+      "movingAverages": {
+        "ma5": 26.034000000000002,
+        "ma10": 26.204,
+        "ma15": 27.166666666666668,
+        "ma20": 27.927999999999997
+      }
+    },
+    {
+      "code": "603667",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 106,
+      "close": 53.7,
+      "high": 53.7,
+      "pct": 10.0,
+      "previousHighs": {
+        "20": 57.4,
+        "60": 58.2
+      },
+      "movingAverages": {
+        "ma5": 48.084,
+        "ma10": 45.636,
+        "ma15": 47.43266666666667,
+        "ma20": 49.1195
+      }
+    },
+    {
+      "code": "603683",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 104,
+      "close": 14.62,
+      "high": 14.62,
+      "pct": 10.01,
+      "previousHighs": {
+        "20": 19.47,
+        "60": 19.47
+      },
+      "movingAverages": {
+        "ma5": 13.097999999999999,
+        "ma10": 13.002,
+        "ma15": 14.359333333333332,
+        "ma20": 15.156
+      }
+    },
+    {
+      "code": "603686",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 106,
+      "close": 12.87,
+      "high": 12.87,
+      "pct": 10.0,
+      "previousHighs": {
+        "20": 14.5,
+        "60": 17.02
+      },
+      "movingAverages": {
+        "ma5": 11.48,
+        "ma10": 11.413,
+        "ma15": 11.974666666666668,
+        "ma20": 11.997
+      }
+    },
+    {
+      "code": "603728",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 109,
+      "close": 56.23,
+      "high": 56.23,
+      "pct": 10.0,
+      "previousHighs": {
+        "20": 61.68,
+        "60": 61.68
+      },
+      "movingAverages": {
+        "ma5": 50.965999999999994,
+        "ma10": 49.044,
+        "ma15": 51.49066666666667,
+        "ma20": 53.572500000000005
+      }
+    },
+    {
+      "code": "603739",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 104,
+      "close": 12.67,
+      "high": 12.67,
+      "pct": 9.98,
+      "previousHighs": {
+        "20": 12.6,
+        "60": 15.44
+      },
+      "movingAverages": {
+        "ma5": 11.114,
+        "ma10": 11.03,
+        "ma15": 11.228666666666667,
+        "ma20": 11.394
+      }
+    },
+    {
+      "code": "603757",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 104,
+      "close": 36.85,
+      "high": 36.85,
+      "pct": 10.0,
+      "previousHighs": {
+        "20": 45.96,
+        "60": 77.59
+      },
+      "movingAverages": {
+        "ma5": 33.08,
+        "ma10": 33.274,
+        "ma15": 35.474000000000004,
+        "ma20": 37.1915
+      }
+    },
+    {
+      "code": "603773",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 103,
+      "close": 54.81,
+      "high": 54.81,
+      "pct": 9.99,
+      "previousHighs": {
+        "20": 63.5,
+        "60": 117.2
+      },
+      "movingAverages": {
+        "ma5": 48.596,
+        "ma10": 48.535000000000004,
+        "ma15": 50.80466666666667,
+        "ma20": 52.432
+      }
+    },
+    {
+      "code": "603809",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 104,
+      "close": 8.9,
+      "high": 8.9,
+      "pct": 10.01,
+      "previousHighs": {
+        "20": 9.57,
+        "60": 9.79
+      },
+      "movingAverages": {
+        "ma5": 8.108,
+        "ma10": 7.934,
+        "ma15": 8.254666666666667,
+        "ma20": 8.392
+      }
+    },
+    {
+      "code": "603880",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 102,
+      "close": 6.11,
+      "high": 6.11,
+      "pct": 10.09,
+      "previousHighs": {
+        "20": 8.48,
+        "60": 9.72
+      },
+      "movingAverages": {
+        "ma5": 5.51,
+        "ma10": 5.49,
+        "ma15": 6.015333333333333,
+        "ma20": 6.476000000000001
+      }
+    },
+    {
+      "code": "603893",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 108,
+      "close": 232.89,
+      "high": 232.89,
+      "pct": 10.0,
+      "previousHighs": {
+        "20": 237.37,
+        "60": 237.37
+      },
+      "movingAverages": {
+        "ma5": 207.652,
+        "ma10": 199.818,
+        "ma15": 205.68466666666666,
+        "ma20": 207.94850000000002
+      }
+    },
+    {
+      "code": "603929",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 107,
+      "close": 90.77,
+      "high": 90.77,
+      "pct": 10.0,
+      "previousHighs": {
+        "20": 102.5,
+        "60": 187.85
+      },
+      "movingAverages": {
+        "ma5": 80.838,
+        "ma10": 80.872,
+        "ma15": 83.988,
+        "ma20": 86.7795
+      }
+    },
+    {
+      "code": "603950",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 106,
+      "close": 30.38,
+      "high": 30.38,
+      "pct": 9.99,
+      "previousHighs": {
+        "20": 38.3,
+        "60": 66.6
+      },
+      "movingAverages": {
+        "ma5": 27.125999999999998,
+        "ma10": 27.038,
+        "ma15": 28.990000000000002,
+        "ma20": 30.8305
+      }
+    },
+    {
+      "code": "603955",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 101,
+      "close": 31.0,
+      "high": 31.0,
+      "pct": 10.01,
+      "previousHighs": {
+        "20": 38.99,
+        "60": 38.99
+      },
+      "movingAverages": {
+        "ma5": 28.01,
+        "ma10": 28.270999999999997,
+        "ma15": 30.028666666666666,
+        "ma20": 30.654000000000003
+      }
+    },
+    {
+      "code": "603956",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 102,
+      "close": 7.1,
+      "high": 7.1,
+      "pct": 10.08,
+      "previousHighs": {
+        "20": 7.67,
+        "60": 8.2
+      },
+      "movingAverages": {
+        "ma5": 6.302,
+        "ma10": 6.072,
+        "ma15": 6.354666666666666,
+        "ma20": 6.444
+      }
+    },
+    {
+      "code": "603986",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 115,
+      "close": 239.07,
+      "high": 239.07,
+      "pct": 10.0,
+      "previousHighs": {
+        "20": 274.28,
+        "60": 455.81
+      },
+      "movingAverages": {
+        "ma5": 212.954,
+        "ma10": 213.56,
+        "ma15": 222.52466666666666,
+        "ma20": 229.74349999999998
+      }
+    },
+    {
+      "code": "603990",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 106,
+      "close": 20.81,
+      "high": 20.81,
+      "pct": 9.99,
+      "previousHighs": {
+        "20": 25.42,
+        "60": 25.42
+      },
+      "movingAverages": {
+        "ma5": 19.157999999999998,
+        "ma10": 19.829,
+        "ma15": 21.024,
+        "ma20": 21.394
+      }
+    },
+    {
+      "code": "605018",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 104,
+      "close": 13.9,
+      "high": 13.9,
+      "pct": 9.97,
+      "previousHighs": {
+        "20": 13.66,
+        "60": 14.15
+      },
+      "movingAverages": {
+        "ma5": 12.934000000000001,
+        "ma10": 11.642,
+        "ma15": 11.208,
+        "ma20": 10.9855
+      }
+    },
+    {
+      "code": "605118",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 112,
+      "close": 25.58,
+      "high": 25.58,
+      "pct": 10.02,
+      "previousHighs": {
+        "20": 39.33,
+        "60": 39.33
+      },
+      "movingAverages": {
+        "ma5": 23.016,
+        "ma10": 23.205000000000002,
+        "ma15": 26.462666666666667,
+        "ma20": 28.589
+      }
+    },
+    {
+      "code": "605133",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 99,
+      "close": 22.92,
+      "high": 22.92,
+      "pct": 9.98,
+      "previousHighs": {
+        "20": 29.06,
+        "60": 31.16
+      },
+      "movingAverages": {
+        "ma5": 20.740000000000002,
+        "ma10": 21.09,
+        "ma15": 22.746666666666666,
+        "ma20": 23.852
+      }
+    },
+    {
+      "code": "605168",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 99,
+      "close": 40.05,
+      "high": 40.05,
+      "pct": 10.0,
+      "previousHighs": {
+        "20": 47.32,
+        "60": 57.2
+      },
+      "movingAverages": {
+        "ma5": 35.882,
+        "ma10": 34.881,
+        "ma15": 37.11266666666666,
+        "ma20": 38.034499999999994
+      }
+    },
+    {
+      "code": "605287",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 99,
+      "close": 39.34,
+      "high": 39.34,
+      "pct": 10.01,
+      "previousHighs": {
+        "20": 57.47,
+        "60": 57.47
+      },
+      "movingAverages": {
+        "ma5": 35.402,
+        "ma10": 35.086,
+        "ma15": 39.025333333333336,
+        "ma20": 42.588499999999996
+      }
+    },
+    {
+      "code": "605288",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 99,
+      "close": 61.85,
+      "high": 61.85,
+      "pct": 9.99,
+      "previousHighs": {
+        "20": 77.77,
+        "60": 77.77
+      },
+      "movingAverages": {
+        "ma5": 57.388,
+        "ma10": 57.376,
+        "ma15": 62.10133333333333,
+        "ma20": 63.893499999999996
+      }
+    },
+    {
+      "code": "605358",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 99,
+      "close": 29.78,
+      "high": 29.78,
+      "pct": 10.01,
+      "previousHighs": {
+        "20": 33.59,
+        "60": 51.25
+      },
+      "movingAverages": {
+        "ma5": 26.663999999999998,
+        "ma10": 27.274,
+        "ma15": 28.346666666666668,
+        "ma20": 29.025
+      }
+    },
+    {
+      "code": "605376",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 99,
+      "close": 71.15,
+      "high": 71.15,
+      "pct": 10.0,
+      "previousHighs": {
+        "20": 85.23,
+        "60": 191.16
+      },
+      "movingAverages": {
+        "ma5": 63.422000000000004,
+        "ma10": 63.202,
+        "ma15": 66.73666666666666,
+        "ma20": 69.1495
+      }
+    },
+    {
+      "code": "688071",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 99,
+      "close": 40.01,
+      "high": 40.01,
+      "pct": 20.01,
+      "previousHighs": {
+        "20": 52.0,
+        "60": 62.0
+      },
+      "movingAverages": {
+        "ma5": 33.472,
+        "ma10": 32.056,
+        "ma15": 35.42266666666667,
+        "ma20": 38.5015
+      }
+    },
+    {
+      "code": "688179",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 99,
+      "close": 16.14,
+      "high": 16.14,
+      "pct": 20.0,
+      "previousHighs": {
+        "20": 15.89,
+        "60": 26.11
+      },
+      "movingAverages": {
+        "ma5": 13.228,
+        "ma10": 13.081,
+        "ma15": 13.596666666666666,
+        "ma20": 13.9055
+      }
+    },
+    {
+      "code": "688195",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 99,
+      "close": 122.81,
+      "high": 122.81,
+      "pct": 20.0,
+      "previousHighs": {
+        "20": 113.29,
+        "60": 225.04
+      },
+      "movingAverages": {
+        "ma5": 97.28,
+        "ma10": 92.17699999999999,
+        "ma15": 93.51066666666667,
+        "ma20": 94.5945
+      }
+    },
+    {
+      "code": "688203",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 99,
+      "close": 18.86,
+      "high": 18.86,
+      "pct": 19.97,
+      "previousHighs": {
+        "20": 16.57,
+        "60": 26.35
+      },
+      "movingAverages": {
+        "ma5": 15.274000000000001,
+        "ma10": 13.979,
+        "ma15": 14.149333333333335,
+        "ma20": 14.210999999999999
+      }
+    },
+    {
+      "code": "688485",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 99,
+      "close": 85.06,
+      "high": 85.06,
+      "pct": 20.01,
+      "previousHighs": {
+        "20": 89.47,
+        "60": 130.2
+      },
+      "movingAverages": {
+        "ma5": 67.416,
+        "ma10": 63.275999999999996,
+        "ma15": 66.52666666666667,
+        "ma20": 68.646
+      }
+    },
+    {
+      "code": "688489",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 99,
+      "close": 26.96,
+      "high": 26.96,
+      "pct": 19.98,
+      "previousHighs": {
+        "20": 25.18,
+        "60": 30.07
+      },
+      "movingAverages": {
+        "ma5": 21.82,
+        "ma10": 21.304,
+        "ma15": 21.800666666666665,
+        "ma20": 22.3035
+      }
+    },
+    {
+      "code": "688535",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 99,
+      "close": 94.02,
+      "high": 94.02,
+      "pct": 20.0,
+      "previousHighs": {
+        "20": 80.61,
+        "60": 119.8
+      },
+      "movingAverages": {
+        "ma5": 73.352,
+        "ma10": 71.67,
+        "ma15": 72.05133333333333,
+        "ma20": 72.55199999999999
+      }
+    },
+    {
+      "code": "688627",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 99,
+      "close": 249.79,
+      "high": 249.79,
+      "pct": 20.0,
+      "previousHighs": {
+        "20": 271.99,
+        "60": 603.6
+      },
+      "movingAverages": {
+        "ma5": 199.398,
+        "ma10": 198.536,
+        "ma15": 208.57466666666667,
+        "ma20": 214.36700000000002
+      }
+    },
+    {
+      "code": "688629",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 99,
+      "close": 133.2,
+      "high": 133.2,
+      "pct": 20.0,
+      "previousHighs": {
+        "20": 111.0,
+        "60": 159.88
+      },
+      "movingAverages": {
+        "ma5": 103.18199999999999,
+        "ma10": 97.977,
+        "ma15": 92.76,
+        "ma20": 87.2295
+      }
+    },
+    {
+      "code": "688636",
+      "date": "2026-11-30",
+      "firstDate": "2026-02-27",
+      "bars": 99,
+      "close": 21.67,
+      "high": 21.67,
+      "pct": 19.99,
+      "previousHighs": {
+        "20": 22.21,
+        "60": 24.12
+      },
+      "movingAverages": {
+        "ma5": 17.264000000000003,
+        "ma10": 16.727,
+        "ma15": 17.637999999999998,
+        "ma20": 17.982499999999998
+      }
+    },
+    {
+      "code": "688820",
+      "date": "2026-11-30",
+      "firstDate": "2026-04-21",
+      "bars": 82,
+      "close": 145.58,
+      "high": 145.58,
+      "pct": 20.0,
+      "previousHighs": {
+        "20": 121.32,
+        "60": 171.44
+      },
+      "movingAverages": {
+        "ma5": 109.14200000000001,
+        "ma10": 103.109,
+        "ma15": 97.23733333333332,
+        "ma20": 93.56649999999999
+      }
+    }
+  ]
+}
