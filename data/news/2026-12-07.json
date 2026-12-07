@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-07",
+  "rankingMethod": "按当日及周末新增信息、跨媒体关注程度、对全球科技叙事和A股主线的潜在影响排序。产业映射是分析，不等同于订单或股价因果。",
+  "items": [
+    {
+      "category": "政策",
+      "heat": "今日政策主线",
+      "title": "政治局研究2027年经济工作，提出完善资本市场稳市机制",
+      "whyHot": "12月7日午后公布的年度经济部署，同时涉及财政、货币、内需与资本市场，是今天影响全市场预期的信息增量。新华社通稿与财联社等报道已交叉核对。",
+      "impact": "分析：财政和流动性预期可能影响券商、消费和科技成长估值；现代化产业体系部署也影响科技投资叙事。政策表述尚不能替代具体预算、项目与企业订单。",
+      "relatedThemes": ["宏观政策", "券商金融", "扩大内需", "科技创新"],
+      "watch": "跟踪后续经济工作会议、财政安排与稳市机制细则，并观察政策发布后的成交和承接。",
+      "source": "新华社（中央网信办转载）、财联社、联合早报",
+      "url": "https://www.cac.gov.cn/2026-12/07/c_1798401729198362.htm",
+      "publishedDate": "2026-12-07",
+      "crossChecks": ["https://www.cls.cn/detail/2555080", "https://www.zaobao.com.sg/news/china/story20261207-10116712"]
+    },
+    {
+      "category": "全球科技",
+      "heat": "周末全球AI安全焦点",
+      "title": "AI密码研究监管讨论升级，OpenAI与Anthropic提前推进后量子迁移",
+      "whyHot": "路透12月6日报道NSA正考虑限制敏感AI密码研究，Axios与AP跟进；周末联合声明还把两家模型公司的自身迁移计划提前至2027年上半年。监管方案的执行方式仍未明确。",
+      "impact": "分析：焦点从模型能力扩展到云服务、身份系统和密码基础设施迁移，可能增加网络安全、商用密码及系统改造需求。现有公开信息不能证明通用加密已被全面攻破。",
+      "relatedThemes": ["AI安全", "后量子密码", "网络安全", "云基础设施"],
+      "watch": "区分已发布的迁移安排与仍在讨论的监管方案，核对标准适用性、客户预算和迁移时间表。",
+      "source": "Reuters、Axios、AP；美国政府加密声明",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "publishedDate": "2026-12-06（北京时间12月7日持续更新）",
+      "crossChecks": ["https://www.marketscreener.com/news/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work-ce7851d2d088f323", "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models", "https://apnews.com/article/bd8ee8d5cfe695f147b2acd85f62b592", "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf"]
+    },
+    {
+      "category": "AI基础设施",
+      "heat": "国产训练集群规模交付",
+      "title": "两万卡国产GPU集群完成交付并点亮，大规模训练进入工程验证阶段",
+      "whyHot": "周日晚披露、今天被InfoQ、电子工程专辑和每经集中报道的增量，是2万卡MTT S5000已交付并上架点亮，国产训练基础设施进入更大规模的工程交付验证。",
+      "impact": "分析：可能强化国产GPU、集群网络、服务器与供电散热的协同叙事。但交付和点亮不等同于集群训练效率、长期利用率或已确认收入。",
+      "relatedThemes": ["国产GPU", "AI训练集群", "高速互连", "服务器与液冷"],
+      "watch": "核对实际训练任务、扩展效率、稳定性、客户验收和收入确认，避免把卡数直接换算为有效算力。",
+      "source": "巨潮资讯原始披露、InfoQ、电子工程专辑、每日经济新闻",
+      "url": "https://www.infoq.cn/article/OXk09PQ9asoIvv8BVrGB",
+      "publishedDate": "2026-12-06披露，12月7日报道",
+      "crossChecks": ["https://static.cninfo.com.cn/finalpage/2026-12-07/1225710450.PDF", "https://www.eet-china.com/news/202612078600.html", "https://m.nbd.com.cn/articles/2026-12-07/4671508.html"]
+    },
+    {
+      "category": "AI Agent",
+      "heat": "周末平台生态热议",
+      "title": "苹果被曝讨论AI智能体商店，Siri与应用分发的关系受到关注",
+      "whyHot": "Gurman在12月6日通讯中披露苹果内部讨论Agent商店，今天多家科技媒体延续解读。它涉及手机入口、应用分发和开发者商业模式，但仍是媒体报道的内部方案。",
+      "impact": "分析：若后续落地，可能把端侧助手从回答问题推进到跨应用执行任务，影响应用软件、身份授权与端侧AI生态；目前没有据此确认的新产品、上线日期或A股供应链订单。",
+      "relatedThemes": ["AI Agent", "端侧AI", "移动应用生态", "消费电子"],
+      "watch": "以苹果正式开发者文档、Siri接口和App Store规则为落地依据，持续区分内部讨论与已发布产品。",
+      "source": "Bloomberg Power On线索；天极网及多家科技媒体交叉解读",
+      "url": "https://mobile.yesky.com/159/388159.shtml",
+      "publishedDate": "2026-12-06报道，12月7日延续热议",
+      "crossChecks": ["https://bloomberg.com/newsletters/power-on/latest", "https://www.cupertino.news/news/federighi-has-pushed-back-on-fundamentally-rebuilding-ios-as-apple-weighs-ai-agents-bloomb", "https://www.advanceintelligence.ai/2026-12-06/all"]
+    },
+    {
+      "category": "机器人",
+      "heat": "今日开发者大会",
+      "title": "地瓜机器人披露旭日7三款芯片规划，机器人端侧计算生态扩张",
+      "whyHot": "12月7日DDC开发者大会披露累计芯片出货超过1000万颗，并规划2027年上半年推出三款旭日7芯片，最高100 TOPS。新浪科技与IT之家报道相互印证。",
+      "impact": "分析：机器人计算平台正向多品类和开发者生态延伸，可能带动端侧视觉、控制与智能硬件开发需求。公司披露的出货和覆盖口径仍需与实际产品收入区分。",
+      "relatedThemes": ["机器人", "具身智能", "端侧芯片", "机器视觉"],
+      "watch": "跟踪芯片正式量产、功耗、工具链、客户产品上市和持续出货，不把峰值TOPS等同于机器人任务表现。",
+      "source": "新浪科技、IT之家（凤凰科技转载）、经济通",
+      "url": "https://tech.ifeng.com/c/8yet0Mu4mXe",
+      "publishedDate": "2026-12-07",
+      "crossChecks": ["https://news2.gorich.com.tw/news?n=70483536&s=cn", "https://money.finance.sina.com.cn/corp/go.php/vCB_AllNewsStock/symbol/sz300024.phtml"]
+    },
+    {
+      "category": "开源AI",
+      "heat": "今日开源Agent研究讨论",
+      "title": "微软研究团队Freehand引发讨论：极简Agent框架如何影响成本与执行能力",
+      "whyHot": "12月1日发表的Freehand论文和开源项目，今天获量子位等集中解读。新增热度围绕极简工具接口与模型自主管理上下文，评测优势来自作者特定设置。",
+      "impact": "分析：Agent竞争不仅是基础模型，也涉及执行框架、上下文与资源管理；可能影响AI开发工具和企业自动化的单位任务成本，不应把实验结果推广成所有模型和业务都更优。",
+      "relatedThemes": ["开源AI", "AI Agent", "开发者工具", "企业自动化"],
+      "watch": "查看官方复现配置、任务成功率和总成本，并核验业务中的权限边界、失败恢复及实际可用性。",
+      "source": "Microsoft官方GitHub、arXiv论文、量子位（智源社区转载）",
+      "url": "https://github.com/microsoft/FreeHand",
+      "publishedDate": "2026-12-01发布，12月7日媒体集中解读",
+      "crossChecks": ["https://arxiv.org/abs/2612.02442", "https://hub.baai.ac.cn/view/60418"]
+    },
+    {
+      "category": "半导体",
+      "heat": "周末存储供需争议",
+      "title": "24GB手机内存停产报道引发争议，SK海力士回应将按客户需求灵活供应",
+      "whyHot": "12月6日韩媒供应链消息延续至今天，焦点是高容量LPDDR5X的成本与产品组合。公司回应强调按需求供应，不能将报道简单写成永久退出24GB产品。",
+      "impact": "分析：AI基础设施与消费电子对存储资源的需求需要分开核验，成本上升可能推动手机配置调整；A股映射包括存储、模组和终端，但不意味着所有环节利润同步增加。",
+      "relatedThemes": ["存储芯片", "LPDDR5X", "AI服务器内存", "智能手机"],
+      "watch": "以正式供货与客户规格为准，跟踪存储价格、交期和公司回应，区分短期排产调整与长期退出。",
+      "source": "IT之家引述韩媒及SK海力士回应；DIGITIMES交叉报道",
+      "url": "https://www.ithome.com/1/037/716.htm",
+      "publishedDate": "2026-12-06，12月7日延续讨论",
+      "crossChecks": ["https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=777198"]
+    }
+  ]
+}
