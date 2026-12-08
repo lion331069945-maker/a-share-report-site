@@ -1,129 +1,94 @@
 {
-  "date": "2026-12-07",
-  "session": "竞价观察（收盘回看）",
-  "updatedAt": "2026-12-07 18:16:11 +08:00",
-  "source": "东方财富当日09:30前首封样本的收盘回看；封单为收盘快照。保留远端当日已有竞价观察，不代表完整09:25历史封单。",
-  "limitUpCount": 5,
-  "totalSealFund": 678562511.0,
-  "maxLadder": 4,
+  "date": "2026-12-08",
+  "session": "竞价观察",
+  "updatedAt": "2026-12-08 19:54:00 +08:00",
+  "source": "东方财富涨停池 getTopicZTPool(date=20261208)；口径为 09:25-09:30 期间已封住涨停的竞价/早盘封板票，后续炸板仍保留并标注状态。",
+  "limitUpCount": 3,
+  "totalSealFund": 220748647.0,
+  "maxLadder": 2,
   "hotSectors": [
     {
       "name": "其他轮动",
       "count": 2,
-      "sealFund": 408533604.0
+      "sealFund": 157280850.0
     },
     {
-      "name": "AI硬件/CPO/半导体",
-      "count": 2,
-      "sealFund": 143653379.0
-    },
-    {
-      "name": "地产基建/城市更新",
+      "name": "资源品/金属材料/高股息",
       "count": 1,
-      "sealFund": 126375528.0
+      "sealFund": 63467797.0
     }
   ],
   "forecast": [
     {
-      "title": "收盘回看口径",
-      "text": "共保留5只当日观察记录，收盘仍封板者使用收盘封单；不用于还原09:25竞价峰值。"
+      "title": "结构性活跃",
+      "text": "竞价封板3只，更多是结构性机会。重点看其他轮动(2)、资源品/金属材料/高股息(1)能否带动同方向后排。"
+    },
+    {
+      "title": "主线观察",
+      "text": "板块上优先看其他轮动(2)、资源品/金属材料/高股息(1)。若开盘15分钟内同方向出现换手板或趋势核心放量上攻，说明竞价强度有扩散价值。"
+    },
+    {
+      "title": "风险信号",
+      "text": "短线高度暂不明显 若竞价封板票开盘后封单快速衰减、前排炸板不回封，今日盘面容易从强预期转入分歧。"
     }
   ],
   "stocks": [
     {
-      "code": "603232.SH",
-      "name": "格尔软件",
-      "sector": "软件开发",
+      "code": "000721.SZ",
+      "name": "西安饮食",
+      "sector": "酒店餐饮",
       "theme": "其他轮动",
-      "ladder": 4,
-      "price": 21.31,
-      "sealFund": 318246459.0,
-      "sealVolume": 14934137.0,
-      "firstLimitTime": "09:25:01",
-      "lastLimitTime": "09:25:01",
-      "reopenCount": 0,
-      "status": "竞价封板",
-      "pct": 10.02,
-      "amount": 113330054.0,
-      "turnover": 2.3,
-      "capturedAt": "2026-12-07 18:16:11 +08:00",
-      "note": "4连板竞价封住，是短线高度和情绪强弱的核心观察点。"
-    },
-    {
-      "code": "000536.SZ",
-      "name": "华映科技",
-      "sector": "光学光电",
-      "theme": "AI硬件/CPO/半导体",
-      "ladder": 4,
-      "price": 4.37,
-      "sealFund": 77167325.0,
-      "sealVolume": 17658427.0,
+      "ladder": 2,
+      "price": 6.86,
+      "sealFund": 120874572.0,
+      "sealVolume": 17620200.0,
       "firstLimitTime": "09:25:00",
-      "lastLimitTime": "13:24:33",
-      "reopenCount": 3,
-      "status": "竞价封板，后续开板3次",
-      "pct": 10.08,
-      "amount": 1416743040.0,
-      "turnover": 11.75,
-      "capturedAt": "2026-12-07 18:16:11 +08:00",
-      "note": "4连板竞价封住，是短线高度和情绪强弱的核心观察点。"
-    },
-    {
-      "code": "603038.SH",
-      "name": "华立股份",
-      "sector": "装修建材",
-      "theme": "地产基建/城市更新",
-      "ladder": 2,
-      "price": 14.37,
-      "sealFund": 126375528.0,
-      "sealVolume": 8794400.0,
-      "firstLimitTime": "09:25:02",
-      "lastLimitTime": "09:25:02",
+      "lastLimitTime": "09:25:00",
       "reopenCount": 0,
       "status": "竞价封板",
-      "pct": 10.03,
-      "amount": 53960787.0,
-      "turnover": 1.4,
-      "capturedAt": "2026-12-07 18:16:11 +08:00",
-      "note": "地产基建/城市更新方向竞价封板，观察同板块是否扩散。"
-    },
-    {
-      "code": "603838.SH",
-      "name": "四通股份",
-      "sector": "家居用品",
-      "theme": "其他轮动",
-      "ladder": 2,
-      "price": 14.15,
-      "sealFund": 90287145.0,
-      "sealVolume": 6380717.0,
-      "firstLimitTime": "09:25:02",
-      "lastLimitTime": "09:25:02",
-      "reopenCount": 0,
-      "status": "竞价封板",
-      "pct": 10.03,
-      "amount": 4782459.0,
-      "turnover": 0.11,
-      "capturedAt": "2026-12-07 18:16:11 +08:00",
+      "pct": 9.94,
+      "amount": 59687687.0,
+      "turnover": 1.7,
+      "capturedAt": "19:54:00",
       "note": "其他轮动方向竞价封板，观察同板块是否扩散。"
     },
     {
-      "code": "002855.SZ",
-      "name": "捷荣技术",
-      "sector": "消费电子",
-      "theme": "AI硬件/CPO/半导体",
-      "ladder": 2,
-      "price": 13.11,
-      "sealFund": 66486054.0,
-      "sealVolume": 5071400.0,
+      "code": "600255.SH",
+      "name": "鑫科材料",
+      "sector": "金属新材",
+      "theme": "资源品/金属材料/高股息",
+      "ladder": 1,
+      "price": 2.84,
+      "sealFund": 63467797.0,
+      "sealVolume": 22347816.0,
+      "firstLimitTime": "09:25:02",
+      "lastLimitTime": "09:25:02",
+      "reopenCount": 0,
+      "status": "竞价封板",
+      "pct": 10.08,
+      "amount": 106727865.0,
+      "turnover": 2.08,
+      "capturedAt": "19:54:00",
+      "note": "资源品/金属材料/高股息方向竞价封板，观察同板块是否扩散。"
+    },
+    {
+      "code": "002692.SZ",
+      "name": "远程股份",
+      "sector": "电网设备",
+      "theme": "其他轮动",
+      "ladder": 1,
+      "price": 3.69,
+      "sealFund": 36406278.0,
+      "sealVolume": 9866200.0,
       "firstLimitTime": "09:30:00",
       "lastLimitTime": "09:30:00",
       "reopenCount": 0,
       "status": "竞价封板",
-      "pct": 9.98,
-      "amount": 81767637.0,
-      "turnover": 2.53,
-      "capturedAt": "2026-12-07 18:16:11 +08:00",
-      "note": "AI硬件/CPO/半导体方向竞价封板，观察同板块是否扩散。"
+      "pct": 10.15,
+      "amount": 26350340.0,
+      "turnover": 1.0,
+      "capturedAt": "19:54:00",
+      "note": "其他轮动方向竞价封板，观察同板块是否扩散。"
     }
   ]
 }
