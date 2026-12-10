@@ -1,118 +1,113 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "session": "竞价观察",
-  "updatedAt": "2026-12-09 20:48:21 +08:00",
-  "source": "东方财富涨停池 getTopicZTPool(date=20261209)；口径为 09:25-09:30 期间已封住涨停的竞价/早盘封板票，后续炸板仍保留并标注状态。",
+  "updatedAt": "2026-12-10 23:24:52 +08:00",
+  "source": "东方财富涨停池 getTopicZTPool(date=20261210)；口径为 09:25-09:30 期间已封住涨停的竞价/早盘封板票，后续炸板仍保留并标注状态。",
   "limitUpCount": 4,
-  "totalSealFund": 296669894.0,
-  "maxLadder": 4,
+  "totalSealFund": 536151055.0,
+  "maxLadder": 3,
   "hotSectors": [
+    {
+      "name": "机器人/高端制造/汽车链",
+      "count": 2,
+      "sealFund": 180111612.0
+    },
     {
       "name": "其他轮动",
       "count": 2,
-      "sealFund": 147408353.0
-    },
-    {
-      "name": "机器人/高端制造/汽车链",
-      "count": 1,
-      "sealFund": 90280960.0
-    },
-    {
-      "name": "AI硬件/CPO/半导体",
-      "count": 1,
-      "sealFund": 58980581.0
+      "sealFund": 356039443.0
     }
   ],
   "forecast": [
     {
       "title": "结构性活跃",
-      "text": "竞价封板4只，更多是结构性机会。重点看其他轮动(2)、机器人/高端制造/汽车链(1)、AI硬件/CPO/半导体(1)能否带动同方向后排。"
+      "text": "竞价封板4只，更多是结构性机会。重点看机器人/高端制造/汽车链(2)、其他轮动(2)能否带动同方向后排。"
     },
     {
       "title": "主线观察",
-      "text": "板块上优先看其他轮动(2)、机器人/高端制造/汽车链(1)、AI硬件/CPO/半导体(1)。若开盘15分钟内同方向出现换手板或趋势核心放量上攻，说明竞价强度有扩散价值。"
+      "text": "板块上优先看机器人/高端制造/汽车链(2)、其他轮动(2)。若开盘15分钟内同方向出现换手板或趋势核心放量上攻，说明竞价强度有扩散价值。"
     },
     {
       "title": "风险信号",
-      "text": "最高4连板若继续大单封死，说明短线空间仍在；若高标开板回落，要防情绪退潮。 若竞价封板票开盘后封单快速衰减、前排炸板不回封，今日盘面容易从强预期转入分歧。"
+      "text": "最高3连板若继续大单封死，说明短线空间仍在；若高标开板回落，要防情绪退潮。 若竞价封板票开盘后封单快速衰减、前排炸板不回封，今日盘面容易从强预期转入分歧。"
     }
   ],
   "stocks": [
-    {
-      "code": "000521.SZ",
-      "name": "长虹美菱",
-      "sector": "白色家电",
-      "theme": "其他轮动",
-      "ladder": 4,
-      "price": 6.68,
-      "sealFund": 41359453.0,
-      "sealVolume": 6191535.0,
-      "firstLimitTime": "09:25:00",
-      "lastLimitTime": "14:29:06",
-      "reopenCount": 5,
-      "status": "竞价封板，后续开板5次",
-      "pct": 10.05,
-      "amount": 2030921152.0,
-      "turnover": 35.15,
-      "capturedAt": "20:48:21",
-      "note": "4连板竞价封住，是短线高度和情绪强弱的核心观察点。"
-    },
-    {
-      "code": "000721.SZ",
-      "name": "西安饮食",
-      "sector": "酒店餐饮",
-      "theme": "其他轮动",
-      "ladder": 3,
-      "price": 7.55,
-      "sealFund": 106048900.0,
-      "sealVolume": 14046212.0,
-      "firstLimitTime": "09:25:00",
-      "lastLimitTime": "09:25:00",
-      "reopenCount": 0,
-      "status": "竞价封板",
-      "pct": 10.06,
-      "amount": 92893599.0,
-      "turnover": 2.4,
-      "capturedAt": "20:48:21",
-      "note": "3连板竞价封住，是短线高度和情绪强弱的核心观察点。"
-    },
     {
       "code": "002786.SZ",
       "name": "银宝山新",
       "sector": "专用设备",
       "theme": "机器人/高端制造/汽车链",
-      "ladder": 2,
-      "price": 7.04,
-      "sealFund": 90280960.0,
-      "sealVolume": 12824000.0,
+      "ladder": 3,
+      "price": 7.74,
+      "sealFund": 127377714.0,
+      "sealVolume": 16457069.0,
       "firstLimitTime": "09:25:00",
       "lastLimitTime": "09:25:00",
       "reopenCount": 0,
       "status": "竞价封板",
-      "pct": 10.0,
-      "amount": 36980416.0,
-      "turnover": 1.07,
-      "capturedAt": "20:48:21",
-      "note": "机器人/高端制造/汽车链方向竞价封板，观察同板块是否扩散。"
+      "pct": 9.94,
+      "amount": 37978098.0,
+      "turnover": 1.0,
+      "capturedAt": "23:24:52",
+      "note": "3连板竞价封住，是短线高度和情绪强弱的核心观察点。"
     },
     {
-      "code": "603316.SH",
-      "name": "诚邦股份",
-      "sector": "半导体",
-      "theme": "AI硬件/CPO/半导体",
-      "ladder": 2,
-      "price": 11.33,
-      "sealFund": 58980581.0,
-      "sealVolume": 5205700.0,
-      "firstLimitTime": "09:30:00",
-      "lastLimitTime": "09:30:00",
-      "reopenCount": 0,
-      "status": "竞价封板",
+      "code": "002685.SZ",
+      "name": "华东重机",
+      "sector": "工程机械",
+      "theme": "其他轮动",
+      "ladder": 1,
+      "price": 9.35,
+      "sealFund": 276705143.0,
+      "sealVolume": 29594133.0,
+      "firstLimitTime": "09:25:00",
+      "lastLimitTime": "09:51:15",
+      "reopenCount": 1,
+      "status": "竞价封板，后续开板1次",
       "pct": 10.0,
-      "amount": 69229532.0,
-      "turnover": 2.31,
-      "capturedAt": "20:48:21",
-      "note": "AI硬件/CPO/半导体方向竞价封板，观察同板块是否扩散。"
+      "amount": 833073920.0,
+      "turnover": 8.84,
+      "capturedAt": "23:24:52",
+      "note": "其他轮动方向竞价封板，观察同板块是否扩散。"
+    },
+    {
+      "code": "002148.SZ",
+      "name": "北纬科技",
+      "sector": "通信服务",
+      "theme": "其他轮动",
+      "ladder": 1,
+      "price": 8.87,
+      "sealFund": 79334300.0,
+      "sealVolume": 8944115.0,
+      "firstLimitTime": "09:30:00",
+      "lastLimitTime": "10:25:12",
+      "reopenCount": 2,
+      "status": "竞价封板，后续开板2次",
+      "pct": 10.05,
+      "amount": 1208857152.0,
+      "turnover": 30.26,
+      "capturedAt": "23:24:52",
+      "note": "其他轮动方向竞价封板，观察同板块是否扩散。"
+    },
+    {
+      "code": "002248.SZ",
+      "name": "华东数控",
+      "sector": "通用设备",
+      "theme": "机器人/高端制造/汽车链",
+      "ladder": 1,
+      "price": 10.2,
+      "sealFund": 52733898.0,
+      "sealVolume": 5169990.0,
+      "firstLimitTime": "09:25:00",
+      "lastLimitTime": "14:34:54",
+      "reopenCount": 4,
+      "status": "竞价封板，后续开板4次",
+      "pct": 10.03,
+      "amount": 726261200.0,
+      "turnover": 23.5,
+      "capturedAt": "23:24:52",
+      "note": "机器人/高端制造/汽车链方向竞价封板，观察同板块是否扩散。"
     }
   ]
 }
