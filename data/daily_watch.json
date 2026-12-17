@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "session": "竞价观察",
-  "updatedAt": "2026-12-16 20:26:21 +08:00",
-  "source": "东方财富涨停池 getTopicZTPool(date=20261216)；口径为 09:25-09:30 期间已封住涨停的竞价/早盘封板票，后续炸板仍保留并标注状态。",
+  "updatedAt": "2026-12-17 15:19:58 +08:00",
+  "source": "东方财富涨停池 getTopicZTPool(date=20261217)；口径为 09:25-09:30 期间已封住涨停的竞价/早盘封板票，后续炸板仍保留并标注状态。",
   "limitUpCount": 4,
-  "totalSealFund": 657255323.0,
-  "maxLadder": 3,
+  "totalSealFund": 149125481.0,
+  "maxLadder": 4,
   "hotSectors": [
     {
-      "name": "地产基建/城市更新",
-      "count": 2,
-      "sealFund": 334267128.0
-    },
-    {
       "name": "AI硬件/CPO/半导体",
-      "count": 1,
-      "sealFund": 235337305.0
+      "count": 2,
+      "sealFund": 123446994.0
     },
     {
-      "name": "机器人/高端制造/汽车链",
+      "name": "地产基建/城市更新",
       "count": 1,
-      "sealFund": 87650890.0
+      "sealFund": 14188595.0
+    },
+    {
+      "name": "其他轮动",
+      "count": 1,
+      "sealFund": 11489892.0
     }
   ],
   "forecast": [
     {
       "title": "结构性活跃",
-      "text": "竞价封板4只，更多是结构性机会。重点看地产基建/城市更新(2)、AI硬件/CPO/半导体(1)、机器人/高端制造/汽车链(1)能否带动同方向后排。"
+      "text": "竞价封板4只，更多是结构性机会。重点看AI硬件/CPO/半导体(2)、地产基建/城市更新(1)、其他轮动(1)能否带动同方向后排。"
     },
     {
       "title": "主线观察",
-      "text": "板块上优先看地产基建/城市更新(2)、AI硬件/CPO/半导体(1)、机器人/高端制造/汽车链(1)。若开盘15分钟内同方向出现换手板或趋势核心放量上攻，说明竞价强度有扩散价值。"
+      "text": "板块上优先看AI硬件/CPO/半导体(2)、地产基建/城市更新(1)、其他轮动(1)。若开盘15分钟内同方向出现换手板或趋势核心放量上攻，说明竞价强度有扩散价值。"
     },
     {
       "title": "风险信号",
-      "text": "最高3连板若继续大单封死，说明短线空间仍在；若高标开板回落，要防情绪退潮。 若竞价封板票开盘后封单快速衰减、前排炸板不回封，今日盘面容易从强预期转入分歧。"
+      "text": "最高4连板若继续大单封死，说明短线空间仍在；若高标开板回落，要防情绪退潮。 若竞价封板票开盘后封单快速衰减、前排炸板不回封，今日盘面容易从强预期转入分歧。"
     }
   ],
   "stocks": [
@@ -43,76 +43,76 @@
       "name": "首开股份",
       "sector": "房地产开",
       "theme": "地产基建/城市更新",
-      "ladder": 3,
-      "price": 3.17,
-      "sealFund": 92959628.0,
-      "sealVolume": 29324804.0,
+      "ladder": 4,
+      "price": 3.49,
+      "sealFund": 14188595.0,
+      "sealVolume": 4065500.0,
       "firstLimitTime": "09:25:01",
-      "lastLimitTime": "09:25:01",
-      "reopenCount": 0,
-      "status": "竞价封板",
-      "pct": 10.07,
-      "amount": 154825168.0,
-      "turnover": 1.89,
-      "capturedAt": "20:26:21",
+      "lastLimitTime": "10:26:04",
+      "reopenCount": 2,
+      "status": "竞价封板，后续开板2次",
+      "pct": 10.09,
+      "amount": 1119813248.0,
+      "turnover": 12.65,
+      "capturedAt": "15:19:58",
+      "note": "4连板竞价封住，是短线高度和情绪强弱的核心观察点。"
+    },
+    {
+      "code": "600877.SH",
+      "name": "电科芯片",
+      "sector": "半导体",
+      "theme": "AI硬件/CPO/半导体",
+      "ladder": 3,
+      "price": 13.7,
+      "sealFund": 22811870.0,
+      "sealVolume": 1665100.0,
+      "firstLimitTime": "09:25:01",
+      "lastLimitTime": "09:38:16",
+      "reopenCount": 1,
+      "status": "竞价封板，后续开板1次",
+      "pct": 10.04,
+      "amount": 668503520.0,
+      "turnover": 4.13,
+      "capturedAt": "15:19:58",
       "note": "3连板竞价封住，是短线高度和情绪强弱的核心观察点。"
     },
     {
-      "code": "002133.SZ",
-      "name": "广宇集团",
-      "sector": "房地产开",
-      "theme": "地产基建/城市更新",
-      "ladder": 2,
-      "price": 2.77,
-      "sealFund": 241307500.0,
-      "sealVolume": 87114621.0,
-      "firstLimitTime": "09:30:00",
-      "lastLimitTime": "09:30:00",
-      "reopenCount": 0,
-      "status": "竞价封板",
-      "pct": 9.92,
-      "amount": 123766277.0,
-      "turnover": 5.82,
-      "capturedAt": "20:26:21",
-      "note": "地产基建/城市更新方向竞价封板，观察同板块是否扩散。"
-    },
-    {
-      "code": "002045.SZ",
-      "name": "国光电器",
-      "sector": "消费电子",
+      "code": "000586.SZ",
+      "name": "汇源通信",
+      "sector": "通信设备",
       "theme": "AI硬件/CPO/半导体",
-      "ladder": 1,
-      "price": 11.13,
-      "sealFund": 235337305.0,
-      "sealVolume": 21144412.0,
-      "firstLimitTime": "09:30:00",
-      "lastLimitTime": "09:30:00",
+      "ladder": 2,
+      "price": 11.26,
+      "sealFund": 100635124.0,
+      "sealVolume": 8937400.0,
+      "firstLimitTime": "09:25:00",
+      "lastLimitTime": "09:25:00",
       "reopenCount": 0,
       "status": "竞价封板",
-      "pct": 9.98,
-      "amount": 306612896.0,
-      "turnover": 4.9,
-      "capturedAt": "20:26:21",
+      "pct": 9.96,
+      "amount": 93389314.0,
+      "turnover": 4.34,
+      "capturedAt": "15:19:58",
       "note": "AI硬件/CPO/半导体方向竞价封板，观察同板块是否扩散。"
     },
     {
       "code": "601777.SH",
       "name": "千里科技",
-      "sector": "摩托车及",
-      "theme": "机器人/高端制造/汽车链",
-      "ladder": 1,
-      "price": 6.78,
-      "sealFund": 87650890.0,
-      "sealVolume": 12927860.0,
-      "firstLimitTime": "09:25:01",
-      "lastLimitTime": "09:25:01",
+      "sector": "乘用车",
+      "theme": "其他轮动",
+      "ladder": 2,
+      "price": 7.46,
+      "sealFund": 11489892.0,
+      "sealVolume": 1540200.0,
+      "firstLimitTime": "09:25:00",
+      "lastLimitTime": "09:25:00",
       "reopenCount": 0,
       "status": "竞价封板",
-      "pct": 10.06,
-      "amount": 121049401.0,
-      "turnover": 0.39,
-      "capturedAt": "20:26:21",
-      "note": "机器人/高端制造/汽车链方向竞价封板，观察同板块是否扩散。"
+      "pct": 10.03,
+      "amount": 61529364.0,
+      "turnover": 0.18,
+      "capturedAt": "15:19:58",
+      "note": "其他轮动方向竞价封板，观察同板块是否扩散。"
     }
   ]
 }
