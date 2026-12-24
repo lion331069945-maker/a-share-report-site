@@ -1,142 +1,137 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "session": "竞价观察",
-  "updatedAt": "2026-12-23 15:17:29 +08:00",
-  "source": "东方财富涨停池 getTopicZTPool(date=20261223)；口径为 09:25-09:30 期间已封住涨停的竞价/早盘封板票，后续炸板仍保留并标注状态。",
+  "updatedAt": "2026-12-24 15:28:37 +08:00",
+  "source": "东方财富涨停池 getTopicZTPool(date=20261224)；口径为 09:25-09:30 期间已封住涨停的竞价/早盘封板票，后续炸板仍保留并标注状态。",
   "limitUpCount": 5,
-  "totalSealFund": 1176853095.0,
-  "maxLadder": 5,
+  "totalSealFund": 885553944.0,
+  "maxLadder": 2,
   "hotSectors": [
     {
       "name": "消费零售/家电服饰",
       "count": 2,
-      "sealFund": 537314227.0
-    },
-    {
-      "name": "地产基建/城市更新",
-      "count": 1,
-      "sealFund": 234036236.0
+      "sealFund": 352540107.0
     },
     {
       "name": "其他轮动",
-      "count": 1,
-      "sealFund": 350117210.0
+      "count": 2,
+      "sealFund": 221978739.0
     },
     {
-      "name": "资源品/金属材料/高股息",
+      "name": "AI硬件/CPO/半导体",
       "count": 1,
-      "sealFund": 55385422.0
+      "sealFund": 311035098.0
     }
   ],
   "forecast": [
     {
       "title": "结构性活跃",
-      "text": "竞价封板5只，更多是结构性机会。重点看消费零售/家电服饰(2)、地产基建/城市更新(1)、其他轮动(1)能否带动同方向后排。"
+      "text": "竞价封板5只，更多是结构性机会。重点看消费零售/家电服饰(2)、其他轮动(2)、AI硬件/CPO/半导体(1)能否带动同方向后排。"
     },
     {
       "title": "主线观察",
-      "text": "板块上优先看消费零售/家电服饰(2)、地产基建/城市更新(1)、其他轮动(1)。若开盘15分钟内同方向出现换手板或趋势核心放量上攻，说明竞价强度有扩散价值。"
+      "text": "板块上优先看消费零售/家电服饰(2)、其他轮动(2)、AI硬件/CPO/半导体(1)。若开盘15分钟内同方向出现换手板或趋势核心放量上攻，说明竞价强度有扩散价值。"
     },
     {
       "title": "风险信号",
-      "text": "最高5连板若继续大单封死，说明短线空间仍在；若高标开板回落，要防情绪退潮。 若竞价封板票开盘后封单快速衰减、前排炸板不回封，今日盘面容易从强预期转入分歧。"
+      "text": "短线高度暂不明显 若竞价封板票开盘后封单快速衰减、前排炸板不回封，今日盘面容易从强预期转入分歧。"
     }
   ],
   "stocks": [
-    {
-      "code": "000573.SZ",
-      "name": "粤宏远Ａ",
-      "sector": "房地产开",
-      "theme": "地产基建/城市更新",
-      "ladder": 5,
-      "price": 6.75,
-      "sealFund": 234036236.0,
-      "sealVolume": 34672035.0,
-      "firstLimitTime": "09:30:00",
-      "lastLimitTime": "09:30:00",
-      "reopenCount": 0,
-      "status": "竞价封板",
-      "pct": 9.93,
-      "amount": 420042064.0,
-      "turnover": 9.84,
-      "capturedAt": "15:17:29",
-      "note": "5连板竞价封住，是短线高度和情绪强弱的核心观察点。"
-    },
-    {
-      "code": "002918.SZ",
-      "name": "蒙娜丽莎",
-      "sector": "家居用品",
-      "theme": "其他轮动",
-      "ladder": 2,
-      "price": 10.03,
-      "sealFund": 350117210.0,
-      "sealVolume": 34907000.0,
-      "firstLimitTime": "09:30:00",
-      "lastLimitTime": "09:32:03",
-      "reopenCount": 2,
-      "status": "竞价封板，后续开板2次",
-      "pct": 9.98,
-      "amount": 281000112.0,
-      "turnover": 13.09,
-      "capturedAt": "15:17:29",
-      "note": "封单金额靠前，代表其他轮动方向开盘资金态度较强。"
-    },
-    {
-      "code": "000795.SZ",
-      "name": "英洛华",
-      "sector": "金属新材",
-      "theme": "资源品/金属材料/高股息",
-      "ladder": 2,
-      "price": 10.09,
-      "sealFund": 55385422.0,
-      "sealVolume": 5489140.0,
-      "firstLimitTime": "09:25:00",
-      "lastLimitTime": "14:07:06",
-      "reopenCount": 4,
-      "status": "竞价封板，后续开板4次",
-      "pct": 10.03,
-      "amount": 1589851520.0,
-      "turnover": 14.23,
-      "capturedAt": "15:17:29",
-      "note": "资源品/金属材料/高股息方向竞价封板，观察同板块是否扩散。"
-    },
     {
       "code": "002969.SZ",
       "name": "嘉美包装",
       "sector": "包装印刷",
       "theme": "消费零售/家电服饰",
-      "ladder": 1,
-      "price": 9.54,
-      "sealFund": 496181124.0,
-      "sealVolume": 52010600.0,
+      "ladder": 2,
+      "price": 10.49,
+      "sealFund": 321132887.0,
+      "sealVolume": 30613240.0,
       "firstLimitTime": "09:25:00",
       "lastLimitTime": "09:25:00",
       "reopenCount": 0,
       "status": "竞价封板",
-      "pct": 10.03,
-      "amount": 130243371.0,
-      "turnover": 1.25,
-      "capturedAt": "15:17:29",
+      "pct": 9.96,
+      "amount": 158140526.0,
+      "turnover": 1.38,
+      "capturedAt": "15:28:37",
       "note": "封单金额靠前，代表消费零售/家电服饰方向开盘资金态度较强。"
+    },
+    {
+      "code": "002104.SZ",
+      "name": "恒宝股份",
+      "sector": "通信设备",
+      "theme": "AI硬件/CPO/半导体",
+      "ladder": 2,
+      "price": 12.21,
+      "sealFund": 311035098.0,
+      "sealVolume": 25473800.0,
+      "firstLimitTime": "09:25:00",
+      "lastLimitTime": "09:25:00",
+      "reopenCount": 0,
+      "status": "竞价封板",
+      "pct": 10.0,
+      "amount": 157303152.0,
+      "turnover": 2.12,
+      "capturedAt": "15:28:37",
+      "note": "封单金额靠前，代表AI硬件/CPO/半导体方向开盘资金态度较强。"
     },
     {
       "code": "002005.SZ",
       "name": "德豪润达",
       "sector": "小家电",
       "theme": "消费零售/家电服饰",
-      "ladder": 1,
-      "price": 2.18,
-      "sealFund": 41133103.0,
-      "sealVolume": 18868396.0,
+      "ladder": 2,
+      "price": 2.4,
+      "sealFund": 31407220.0,
+      "sealVolume": 13086342.0,
+      "firstLimitTime": "09:25:00",
+      "lastLimitTime": "09:53:45",
+      "reopenCount": 4,
+      "status": "竞价封板，后续开板4次",
+      "pct": 10.09,
+      "amount": 244661765.0,
+      "turnover": 5.9,
+      "capturedAt": "15:28:37",
+      "note": "消费零售/家电服饰方向竞价封板，观察同板块是否扩散。"
+    },
+    {
+      "code": "603221.SH",
+      "name": "爱丽家居",
+      "sector": "家居用品",
+      "theme": "其他轮动",
+      "ladder": 2,
+      "price": 17.06,
+      "sealFund": 7550756.0,
+      "sealVolume": 442600.0,
       "firstLimitTime": "09:25:00",
       "lastLimitTime": "09:25:00",
       "reopenCount": 0,
       "status": "竞价封板",
-      "pct": 10.1,
-      "amount": 34559331.0,
-      "turnover": 0.9,
-      "capturedAt": "15:17:29",
-      "note": "消费零售/家电服饰方向竞价封板，观察同板块是否扩散。"
+      "pct": 9.99,
+      "amount": 82656280.0,
+      "turnover": 2.0,
+      "capturedAt": "15:28:37",
+      "note": "其他轮动方向竞价封板，观察同板块是否扩散。"
+    },
+    {
+      "code": "002212.SZ",
+      "name": "天融信",
+      "sector": "软件开发",
+      "theme": "其他轮动",
+      "ladder": 1,
+      "price": 7.7,
+      "sealFund": 214427983.0,
+      "sealVolume": 27847790.0,
+      "firstLimitTime": "09:25:00",
+      "lastLimitTime": "09:25:00",
+      "reopenCount": 0,
+      "status": "竞价封板",
+      "pct": 10.0,
+      "amount": 393507696.0,
+      "turnover": 4.38,
+      "capturedAt": "15:28:37",
+      "note": "其他轮动方向竞价封板，观察同板块是否扩散。"
     }
   ]
 }
