@@ -1,123 +1,75 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-28",
   "session": "竞价观察",
-  "updatedAt": "2026-12-25 15:42:15 +08:00",
-  "source": "东方财富涨停池 getTopicZTPool(date=20261225)；口径为 09:25-09:30 期间已封住涨停的竞价/早盘封板票，后续炸板仍保留并标注状态。",
-  "limitUpCount": 4,
-  "totalSealFund": 759245768.0,
-  "maxLadder": 4,
+  "updatedAt": "2026-12-28 16:08:41 +08:00",
+  "source": "东方财富涨停池 getTopicZTPool(date=20261228)；口径为 09:25-09:30 期间已封住涨停的竞价/早盘封板票，后续炸板仍保留并标注状态。",
+  "limitUpCount": 2,
+  "totalSealFund": 308817253.0,
+  "maxLadder": 3,
   "hotSectors": [
     {
-      "name": "机器人/高端制造/汽车链",
+      "name": "其他轮动",
       "count": 1,
-      "sealFund": 219323274.0
-    },
-    {
-      "name": "AI硬件/CPO/半导体",
-      "count": 1,
-      "sealFund": 156604544.0
+      "sealFund": 236143477.0
     },
     {
       "name": "化工材料/新能源材料",
       "count": 1,
-      "sealFund": 336811459.0
-    },
-    {
-      "name": "其他轮动",
-      "count": 1,
-      "sealFund": 46506491.0
+      "sealFund": 72673776.0
     }
   ],
   "forecast": [
     {
-      "title": "结构性活跃",
-      "text": "竞价封板4只，更多是结构性机会。重点看机器人/高端制造/汽车链(1)、AI硬件/CPO/半导体(1)、化工材料/新能源材料(1)能否带动同方向后排。"
+      "title": "竞价偏谨慎",
+      "text": "竞价封板只有2只，盘前情绪不算强。若指数不能快速放量，早盘更适合等分歧后的承接。"
     },
     {
       "title": "主线观察",
-      "text": "板块上优先看机器人/高端制造/汽车链(1)、AI硬件/CPO/半导体(1)、化工材料/新能源材料(1)。若开盘15分钟内同方向出现换手板或趋势核心放量上攻，说明竞价强度有扩散价值。"
+      "text": "板块上优先看其他轮动(1)、化工材料/新能源材料(1)。若开盘15分钟内同方向出现换手板或趋势核心放量上攻，说明竞价强度有扩散价值。"
     },
     {
       "title": "风险信号",
-      "text": "最高4连板若继续大单封死，说明短线空间仍在；若高标开板回落，要防情绪退潮。 若竞价封板票开盘后封单快速衰减、前排炸板不回封，今日盘面容易从强预期转入分歧。"
+      "text": "最高3连板若继续大单封死，说明短线空间仍在；若高标开板回落，要防情绪退潮。 若竞价封板票开盘后封单快速衰减、前排炸板不回封，今日盘面容易从强预期转入分歧。"
     }
   ],
   "stocks": [
     {
-      "code": "002101.SZ",
-      "name": "广东鸿图",
-      "sector": "汽车零部",
-      "theme": "机器人/高端制造/汽车链",
-      "ladder": 4,
-      "price": 10.66,
-      "sealFund": 219323274.0,
-      "sealVolume": 20574416.0,
+      "code": "002212.SZ",
+      "name": "天融信",
+      "sector": "软件开发",
+      "theme": "其他轮动",
+      "ladder": 3,
+      "price": 9.32,
+      "sealFund": 236143477.0,
+      "sealVolume": 25337283.0,
+      "firstLimitTime": "09:25:00",
+      "lastLimitTime": "09:42:21",
+      "reopenCount": 3,
+      "status": "竞价封板，后续开板3次",
+      "pct": 10.04,
+      "amount": 2405814176.0,
+      "turnover": 22.28,
+      "capturedAt": "16:08:41",
+      "note": "3连板竞价封住，是短线高度和情绪强弱的核心观察点。"
+    },
+    {
+      "code": "600135.SH",
+      "name": "乐凯胶片",
+      "sector": "塑料",
+      "theme": "化工材料/新能源材料",
+      "ladder": 1,
+      "price": 7.14,
+      "sealFund": 72673776.0,
+      "sealVolume": 10178400.0,
       "firstLimitTime": "09:25:00",
       "lastLimitTime": "09:25:00",
       "reopenCount": 0,
       "status": "竞价封板",
-      "pct": 10.01,
-      "amount": 155753814.0,
-      "turnover": 2.21,
-      "capturedAt": "15:42:15",
-      "note": "4连板竞价封住，是短线高度和情绪强弱的核心观察点。"
-    },
-    {
-      "code": "002104.SZ",
-      "name": "恒宝股份",
-      "sector": "通信设备",
-      "theme": "AI硬件/CPO/半导体",
-      "ladder": 3,
-      "price": 13.43,
-      "sealFund": 156604544.0,
-      "sealVolume": 11660800.0,
-      "firstLimitTime": "09:25:00",
-      "lastLimitTime": "09:42:33",
-      "reopenCount": 2,
-      "status": "竞价封板，后续开板2次",
-      "pct": 9.99,
-      "amount": 2072679248.0,
-      "turnover": 25.66,
-      "capturedAt": "15:42:15",
-      "note": "3连板竞价封住，是短线高度和情绪强弱的核心观察点。"
-    },
-    {
-      "code": "000985.SZ",
-      "name": "大庆华科",
-      "sector": "炼化及贸",
-      "theme": "化工材料/新能源材料",
-      "ladder": 2,
-      "price": 18.55,
-      "sealFund": 336811459.0,
-      "sealVolume": 18156952.0,
-      "firstLimitTime": "09:30:00",
-      "lastLimitTime": "09:30:48",
-      "reopenCount": 1,
-      "status": "竞价封板，后续开板1次",
       "pct": 10.02,
-      "amount": 261778478.0,
-      "turnover": 10.9,
-      "capturedAt": "15:42:15",
-      "note": "封单金额靠前，代表化工材料/新能源材料方向开盘资金态度较强。"
-    },
-    {
-      "code": "002889.SZ",
-      "name": "东方嘉盛",
-      "sector": "物流",
-      "theme": "其他轮动",
-      "ladder": 1,
-      "price": 18.33,
-      "sealFund": 46506491.0,
-      "sealVolume": 2537179.0,
-      "firstLimitTime": "09:25:00",
-      "lastLimitTime": "09:37:42",
-      "reopenCount": 2,
-      "status": "竞价封板，后续开板2次",
-      "pct": 10.02,
-      "amount": 756785920.0,
-      "turnover": 16.53,
-      "capturedAt": "15:42:15",
-      "note": "其他轮动方向竞价封板，观察同板块是否扩散。"
+      "amount": 59251211.0,
+      "turnover": 1.5,
+      "capturedAt": "16:08:41",
+      "note": "化工材料/新能源材料方向竞价封板，观察同板块是否扩散。"
     }
   ]
 }
